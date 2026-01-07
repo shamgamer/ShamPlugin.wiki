@@ -1,5 +1,5 @@
 Permissions page
-## Current Permissions
+## Current Permissions Version 2.6.0
 ```
 permissions:
   kakchuplugin.map:
