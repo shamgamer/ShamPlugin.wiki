@@ -12,7 +12,7 @@ permissions:
     default: true
 ```
 old kakchuplugin.kakchuversion was moved into /version kakchu
-## For version before 2.5.5
+## For version 2.5.5
 ```
 permissions:
   kakchuplugin.map:
