@@ -1,6 +1,8 @@
 Welcome to the KakchuPlugin wiki! (WIP)
 
-Wiki Pages:
+## Wiki Pages:
 
-[Commands](https://github.com/shamgamer/KakchuPlugin/wiki/Commands)
+**[Commands](https://github.com/shamgamer/KakchuPlugin/wiki/Commands)**
+
+**[Config](https://github.com/shamgamer/KakchuPlugin/wiki/Config)**
 
