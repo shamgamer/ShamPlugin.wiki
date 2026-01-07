@@ -1,4 +1,4 @@
-## Current Commands
+## Current Commands Version 2.6.0
 ```
 /help
 /uptime
