@@ -1,4 +1,4 @@
-Welcome to the KakchuPlugin wiki! (WIP)
+Welcome to the ShamPlugin wiki! (WIP)
 
 ## Wiki Pages:
 
