@@ -1,5 +1,62 @@
 Permissions page
-## Current Permissions Version 2.8.0
+# Current Permissions
+## Version 26.3.0
+```
+permissions:
+
+  shamplugin.map:
+    description: Allows usage of /map command
+    default: true
+
+  shamplugin.help:
+    description: Allows usage of /help command
+    default: true
+
+  shamplugin.uptime:
+    description: Allows usage of /sham uptime command
+    default: true
+
+  shamplugin.streaks.notify:
+    description: Allows login reward reminder messages. Set this node false to disable reminders, even when a numeric override is granted.
+    default: true
+
+  shamplugin.streaks.notify.<number>:
+    description: Adjusts the reminder count (count - <number>); requires shamplugin.streaks.notify.
+    default: false
+
+  shamplugin.streak:
+    description: Allows usage of /streak, /sham streak, /streaktop and /higheststreaktop
+    default: true
+
+  shamplugin.graces:
+    description: Base node for login streak grace overrides. Use shamplugin.graces.<number> to set a player's grace count.
+    default: false
+
+  shamplugin.graces.<number>:
+    description: Replace <number> with the grace amount, for example shamplugin.graces.3.
+    default: false
+
+  shamplugin.streak.get.others:
+    description: Access for /sham streak get <name>
+    default: op
+
+  shamplugin.debug:
+    description: Access for /sham debug commands set
+    default: op
+
+  shamplugin.admin:
+    description: Admin commands
+    default: op
+    children:
+      shamplugin.streak: true
+      shamplugin.streak.get.others: true
+      shamplugin.uptime: true
+      shamplugin.debug: true
+```
+
+# Older and Legacy Versions
+### TODO, missing inbetween versions.
+## Version 2.8.0
 ```
 permissions:
   kakchuplugin.map:
@@ -14,8 +71,8 @@ permissions:
     description: Allows login reward reminder message
     default: true
 ```
-old kakchuplugin.kakchuversion was moved into /version kakchu
-## For version 2.6.0 to 2.7.1
+* Old kakchuplugin.kakchuversion was moved into /version kakchu
+## Versions 2.6.0 to 2.7.1
 ```
 permissions:
   kakchuplugin.map:
@@ -27,7 +84,7 @@ permissions:
     description: Allows usage of /uptime command
     default: true
 ```
-## For version 2.5.5
+## Version 2.5.5
 ```
 permissions:
   kakchuplugin.map:
@@ -43,7 +100,7 @@ permissions:
     description: Allows usage of /uptime command
     default: true
 ```
-## For version 2.5.4
+## For Version 2.5.4
 ```
 permissions:
   kakchuplugin.map:
