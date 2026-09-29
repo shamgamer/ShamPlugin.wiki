@@ -105,7 +105,7 @@ permissions:
     description: Allows usage of /uptime command
     default: true
 ```
-## For Version 2.5.4
+## Version 2.5.4
 ```
 permissions:
   kakchuplugin.map:
