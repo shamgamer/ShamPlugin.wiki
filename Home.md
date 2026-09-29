@@ -4,8 +4,12 @@ It is very much work in progress, information may be lacking or outdated!
 
 ## Wiki Pages:
 
-**[Commands](https://github.com/shamgamer/KakchuPlugin/wiki/Commands)**
+**[Commands](https://github.com/shamgamer/Shamplugin/wiki/Commands)** - Missing 1 section
 
-**[Config](https://github.com/shamgamer/KakchuPlugin/wiki/Config)**
+**[Config](https://github.com/shamgamer/Shamplugin/wiki/Config)** - WIP Outdated
 
-**[Permissions](https://github.com/shamgamer/KakchuPlugin/wiki/Permissions)**
+**[Permissions](https://github.com/shamgamer/Shamplugin/wiki/Permissions)** - WIP
+
+## Examples
+
+[Axrewards](https://github.com/shamgamer/ShamPlugin/wiki/Axrewards-Setup-example) - WIP, Outdated
