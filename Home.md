@@ -4,7 +4,7 @@ It is very much work in progress, information may be lacking or outdated!
 
 ## Wiki Pages:
 
-**[Commands](https://github.com/shamgamer/Shamplugin/wiki/Commands)** - Missing 1 section
+**[Commands](https://github.com/shamgamer/Shamplugin/wiki/Commands)**
 
 **[Config](https://github.com/shamgamer/Shamplugin/wiki/Config)** - WIP Outdated
 
