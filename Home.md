@@ -1,4 +1,6 @@
-Welcome to the ShamPlugin wiki! (WIP)
+Welcome to the ShamPlugin wiki!
+
+It is very much work in progress, information may be lacking or outdated!
 
 ## Wiki Pages:
 
