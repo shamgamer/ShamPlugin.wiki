@@ -28,7 +28,7 @@ The root command `/sham` with no arguments prints a usage list filtered to what 
 
 # Player Commands
 
-#### `/help [page]`
+### `/help [page]`
 Shows the configured list of commands as clickable, hoverable entries (hover = description, click = places the command in your chat input).
 
 - **Argument:** `[page]` — page number (`1`, `2`, …). Omit to show page 1.
