@@ -1,4 +1,9 @@
-Permissions page
+This page includes the plugin.yml permission segment of the plugin for diffrent versions.
+
+for a more in depth and readable breakdown of the permissions relating to commands check this page: [Commands-Permission-Refrence](https://github.com/shamgamer/ShamPlugin/wiki/Commands#permissions-reference) | [Commands](https://github.com/shamgamer/ShamPlugin/wiki/Commands)
+
+> this entire page needs to be reworked.
+
 # Current Permissions
 ## Version 26.3.0
 ```
