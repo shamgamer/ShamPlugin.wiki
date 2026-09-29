@@ -16,9 +16,9 @@
 
 `/sham streak get <user>` - Admin command, description
 
-`/sham streak set <user> <int> <true/false/empty> - Admin command, sets a user's streak to <int>, use false to not update last claim
+`/sham streak set <user> <int> <true/false/empty>` - Admin command, sets a user's streak to <int>, use false to not update last claim
 
-`/sham streak reward <user> <type> - Admin command, meant to be ran by axrewards to reward a player with the configured streak reward
+`/sham streak reward <user> <type>` - Admin command, meant to be ran by axrewards to reward a player with the configured streak reward
 
 `/version shamplugin` - Displays plugin version, build time, creator, and modrinth link
 
