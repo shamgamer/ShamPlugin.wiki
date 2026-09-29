@@ -68,7 +68,7 @@ Shows a leaderboard of the **all-time highest** login streaks ever recorded.
 
 ## Uptime
 
-### `/sham uptime [period]`
+<h3><code>`/sham uptime [period]`</code></h3>
 Shows server uptime statistics for a given period, or all periods at once when no argument is given.
 
 - **Argument:** `[period]` — one of: `day`, `week`, `month`, `year`, `all` / `alltime`, `24h`, `7d`, `30d`, `365d`.
