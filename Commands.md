@@ -158,4 +158,4 @@ A **built-in Paper/Purpur** command (not registered by ShamPlugin) that reports 
 | `shamplugin.debug` | op | `/sham debug …` |
 | `shamplugin.admin` | op | `/sham streak set`, `/sham streak reward` (and bundles the nodes above) |
 
-For the full plugin permissions check the [permissions wiki page](https://github.com/shamgamer/ShamPlugin/wiki/Permissions#current-permissions).
+For the full plugin permissions check the [permissions wiki page](https://github.com/shamgamer/ShamPlugin/wiki/Permissions).
