@@ -6,7 +6,7 @@ For a simpler, command-by-command breakdown of which permission each command nee
 
 ---
 
-## Current Permissions
+# Current Permissions
 All permission nodes present in **v26.3.0**, listed in the same order as `plugin.yml`.
 
 | Node | Default | What it does |
@@ -35,7 +35,7 @@ All permission nodes present in **v26.3.0**, listed in the same order as `plugin
 
 ---
 
-## Removed / Deprecated Permissions
+# Removed / Deprecated Permissions
 Every permission node that existed in an earlier version but is **no longer present in v26.3.0**. "Versions existed" gives the range of stable releases in which the node was defined; pre-release builds are listed in their matching release rather than listed separately.
 
 | Node | Versions existed | What it did | Replaced by / Note |
@@ -54,7 +54,7 @@ Every permission node that existed in an earlier version but is **no longer pres
 
 ---
 
-## Raw `plugin.yml` permissions (by version)
+# Raw `plugin.yml` permissions (by version)
 The `permissions:` block from each release's `plugin.yml`, newest → oldest, so you can diff exactly what changed. Consecutive releases with an identical block are grouped into one range; pre-release builds are omitted here as well. Version labels below are plain text (not headers) to keep the wiki page list clean.
 
 **Version v26.3.0 - v26.3.1 (current)**
