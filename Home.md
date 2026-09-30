@@ -8,7 +8,7 @@ It is very much work in progress, information may be lacking or outdated!
 
 **[Config](https://github.com/shamgamer/Shamplugin/wiki/Config)** - WIP Outdated
 
-**[Permissions](https://github.com/shamgamer/Shamplugin/wiki/Permissions)** - WIP
+**[Permissions](https://github.com/shamgamer/Shamplugin/wiki/Permissions)**
 
 ## Examples
 
