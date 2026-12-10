@@ -6,7 +6,7 @@ It is very much work in progress, information may be lacking or outdated!
 
 **[Commands](https://github.com/shamgamer/Shamplugin/wiki/Commands)**
 
-**[Config](https://github.com/shamgamer/Shamplugin/wiki/Config)** - WIP Outdated
+**[Config](https://github.com/shamgamer/Shamplugin/wiki/Config)**
 
 **[Permissions](https://github.com/shamgamer/Shamplugin/wiki/Permissions)**
 
